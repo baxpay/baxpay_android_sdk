@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Kwota</string>
+    <string name="baxpay_requested_by">Wystawiony przez</string>
+    <string name="baxpay_secured_by">Płatności zabezpiecza BaxPay</string>
+    <string name="baxpay_card">Karta</string>
+    <string name="baxpay_pay">Zapłać %1$s</string>
+    <string name="baxpay_loading">Przygotowywanie bezpiecznej płatności…</string>
+    <string name="baxpay_close">Zamknij</string>
+    <string name="baxpay_test_title">Karty testowe</string>
+    <string name="baxpay_test_card_required">To jest strona testowa: użyj karty testowej. Żadna prawdziwa karta nie zostanie obciążona.</string>
+    <string name="baxpay_bank_title">3D Secure (test)</string>
+    <string name="baxpay_bank_body">W trybie live bank karty poprosiłby teraz płatnika o potwierdzenie. Wybierz, jak zakończy się to testowe uwierzytelnienie.</string>
+    <string name="baxpay_bank_approve">Zakończ uwierzytelnienie</string>
+    <string name="baxpay_bank_refuse">Niech uwierzytelnienie się nie powiedzie</string>
+    <string name="baxpay_payment_failed">Nie udało się zrealizować płatności. Spróbuj ponownie.</string>
+    <string name="baxpay_authentication_failed">Uwierzytelnienie karty (3D Secure) nie powiodło się. Spróbuj ponownie lub użyj innej karty.</string>
+    <string name="baxpay_card_declined">Twoja karta została odrzucona. Użyj innej karty lub innej metody płatności.</string>
+    <string name="baxpay_insufficient_funds">Na Twojej karcie brakuje środków. Użyj innej karty lub innej metody płatności.</string>
+    <string name="baxpay_incorrect_cvc">Kod bezpieczeństwa karty jest nieprawidłowy. Sprawdź go i spróbuj ponownie.</string>
+    <string name="baxpay_expired_card">Ta karta straciła ważność.</string>
+    <string name="baxpay_too_many_tries">Zbyt wiele prób płatności. Odczekaj chwilę i spróbuj ponownie.</string>
+    <string name="baxpay_link_closed">Tego linku nie można już opłacić. Skontaktuj się ze sprzedawcą, jeśli nadal musisz zapłacić.</string>
+</resources>

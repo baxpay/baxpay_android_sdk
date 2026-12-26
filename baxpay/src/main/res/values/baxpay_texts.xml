@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Amount</string>
+    <string name="baxpay_requested_by">Requested by</string>
+    <string name="baxpay_secured_by">Payments secured by BaxPay</string>
+    <string name="baxpay_card">Card</string>
+    <string name="baxpay_pay">Pay %1$s</string>
+    <string name="baxpay_loading">Preparing secure checkout…</string>
+    <string name="baxpay_close">Close</string>
+    <string name="baxpay_test_title">Test cards</string>
+    <string name="baxpay_test_card_required">This is a test page: use a test card. No real card is charged.</string>
+    <string name="baxpay_bank_title">3D Secure (test)</string>
+    <string name="baxpay_bank_body">In live mode, the card\'s bank would now ask the payer to confirm. Choose how this test authentication ends.</string>
+    <string name="baxpay_bank_approve">Complete authentication</string>
+    <string name="baxpay_bank_refuse">Fail authentication</string>
+    <string name="baxpay_payment_failed">The payment could not be completed. Please try again.</string>
+    <string name="baxpay_authentication_failed">The card authentication (3D Secure) failed. Try again, or use another card.</string>
+    <string name="baxpay_card_declined">Your card was declined. Use another card, or another way to pay.</string>
+    <string name="baxpay_insufficient_funds">Your card has insufficient funds. Use another card, or another way to pay.</string>
+    <string name="baxpay_incorrect_cvc">The security code of the card is incorrect. Check it and try again.</string>
+    <string name="baxpay_expired_card">This card has expired.</string>
+    <string name="baxpay_too_many_tries">Too many payment attempts. Please wait and try again.</string>
+    <string name="baxpay_link_closed">This link can no longer be paid. Contact the seller if you still need to pay.</string>
+</resources>

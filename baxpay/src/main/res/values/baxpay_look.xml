@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- The colours and shapes of BaxPay's payment page. -->
+    <color name="baxpay_page">#F3F4F6</color>
+    <color name="baxpay_field">#FFFFFF</color>
+    <color name="baxpay_text">#131316</color>
+    <color name="baxpay_quiet">#6B7280</color>
+    <color name="baxpay_line">#E1E4E8</color>
+    <color name="baxpay_bad">#DC2626</color>
+    <color name="baxpay_warm">#B45309</color>
+    <color name="baxpay_purple">#7D13D8</color>
+    <!-- The payment partner's bar above the page of a bank that has no native screen. Its text is white. -->
+    <color name="stripe_toolbar_color_default" tools:ignore="ResourceName">#7D13D8</color>
+    <color name="stripe_toolbar_color_default_dark" tools:ignore="ResourceName">#7D13D8</color>
+    <dimen name="baxpay_edge">20dp</dimen>
+    <dimen name="baxpay_corner">16dp</dimen>
+    <dimen name="baxpay_button">54dp</dimen>
+
+    <style name="baxpay_form" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/baxpay_text</item>
+        <item name="colorAccent">@color/baxpay_text</item>
+        <item name="colorError">@color/baxpay_bad</item>
+        <item name="colorSurface">@color/baxpay_field</item>
+        <item name="colorOnSurface">@color/baxpay_text</item>
+        <item name="android:textColorPrimary">@color/baxpay_text</item>
+        <item name="android:windowBackground">@color/baxpay_page</item>
+    </style>
+    <style name="baxpay_label" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/baxpay_quiet</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <bool name="baxpay_night">false</bool>
+</resources>

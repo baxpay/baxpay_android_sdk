@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Sumă</string>
+    <string name="baxpay_requested_by">Solicitat de</string>
+    <string name="baxpay_secured_by">Plăți securizate de BaxPay</string>
+    <string name="baxpay_card">Card</string>
+    <string name="baxpay_pay">Plătește %1$s</string>
+    <string name="baxpay_loading">Se pregătește plata securizată…</string>
+    <string name="baxpay_close">Închideți</string>
+    <string name="baxpay_test_title">Carduri de test</string>
+    <string name="baxpay_test_card_required">Aceasta este o pagină de test: folosiți un card de test. Niciun card real nu este debitat.</string>
+    <string name="baxpay_bank_title">3D Secure (test)</string>
+    <string name="baxpay_bank_body">În modul live, banca cardului i-ar cere acum plătitorului să confirme. Alegeți cum se încheie această autentificare de test.</string>
+    <string name="baxpay_bank_approve">Finalizați autentificarea</string>
+    <string name="baxpay_bank_refuse">Faceți autentificarea să eșueze</string>
+    <string name="baxpay_payment_failed">Plata nu a putut fi finalizată. Încercați din nou.</string>
+    <string name="baxpay_authentication_failed">Autentificarea cardului (3D Secure) a eșuat. Încercați din nou sau folosiți alt card.</string>
+    <string name="baxpay_card_declined">Cardul dvs. a fost refuzat. Folosiți alt card sau altă metodă de plată.</string>
+    <string name="baxpay_insufficient_funds">Cardul dvs. nu are fonduri suficiente. Folosiți alt card sau altă metodă de plată.</string>
+    <string name="baxpay_incorrect_cvc">Codul de securitate al cardului este incorect. Verificați-l și încercați din nou.</string>
+    <string name="baxpay_expired_card">Acest card a expirat.</string>
+    <string name="baxpay_too_many_tries">Prea multe încercări de plată. Vă rugăm să așteptați și să încercați din nou.</string>
+    <string name="baxpay_link_closed">Acest link nu mai poate fi plătit. Contactați vânzătorul dacă mai trebuie să plătiți.</string>
+</resources>

@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Montante</string>
+    <string name="baxpay_requested_by">Solicitado por</string>
+    <string name="baxpay_secured_by">Pagamentos protegidos pela BaxPay</string>
+    <string name="baxpay_card">Cartão</string>
+    <string name="baxpay_pay">Pagar %1$s</string>
+    <string name="baxpay_loading">A preparar o pagamento seguro…</string>
+    <string name="baxpay_close">Fechar</string>
+    <string name="baxpay_test_title">Cartões de teste</string>
+    <string name="baxpay_test_card_required">Esta é uma página de teste: use um cartão de teste. Nenhum cartão real é cobrado.</string>
+    <string name="baxpay_bank_title">3D Secure (teste)</string>
+    <string name="baxpay_bank_body">Em modo real, o banco do cartão pediria agora ao pagador que confirmasse. Escolha como termina esta autenticação de teste.</string>
+    <string name="baxpay_bank_approve">Concluir a autenticação</string>
+    <string name="baxpay_bank_refuse">Fazer falhar a autenticação</string>
+    <string name="baxpay_payment_failed">Não foi possível concluir o pagamento. Tente novamente.</string>
+    <string name="baxpay_authentication_failed">A autenticação do cartão (3D Secure) falhou. Tente novamente ou use outro cartão.</string>
+    <string name="baxpay_card_declined">O seu cartão foi recusado. Use outro cartão ou outro meio de pagamento.</string>
+    <string name="baxpay_insufficient_funds">O seu cartão não tem fundos suficientes. Use outro cartão ou outro meio de pagamento.</string>
+    <string name="baxpay_incorrect_cvc">O código de segurança do cartão está incorreto. Verifique-o e tente novamente.</string>
+    <string name="baxpay_expired_card">Este cartão expirou.</string>
+    <string name="baxpay_too_many_tries">Demasiadas tentativas de pagamento. Aguarde e tente novamente.</string>
+    <string name="baxpay_link_closed">Este link já não pode ser pago. Contacte o vendedor se ainda precisar de pagar.</string>
+</resources>

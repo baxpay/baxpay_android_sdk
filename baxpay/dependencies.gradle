@@ -1,0 +1,11 @@
+// What the form needs. Also read by the Flutter and React Native packages, which hold a copy of it.
+dependencies {
+    api 'androidx.activity:activity-ktx:1.13.0'
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.fragment:fragment-ktx:1.8.9'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'com.google.android.gms:play-services-wallet:20.0.0'
+    // Its card fields, its calls and the bank's check. No screen of its own.
+    implementation 'com.stripe:payments-core:23.22.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
+}

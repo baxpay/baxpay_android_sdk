@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Bedrag</string>
+    <string name="baxpay_requested_by">Aangevraagd door</string>
+    <string name="baxpay_secured_by">Betalingen beveiligd door BaxPay</string>
+    <string name="baxpay_card">Kaart</string>
+    <string name="baxpay_pay">%1$s betalen</string>
+    <string name="baxpay_loading">Veilige betaling voorbereiden…</string>
+    <string name="baxpay_close">Sluiten</string>
+    <string name="baxpay_test_title">Testkaarten</string>
+    <string name="baxpay_test_card_required">Dit is een testpagina: gebruik een testkaart. Er wordt geen echte kaart belast.</string>
+    <string name="baxpay_bank_title">3D Secure (test)</string>
+    <string name="baxpay_bank_body">In live-modus zou de bank van de kaart de betaler nu om bevestiging vragen. Kies hoe deze testauthenticatie afloopt.</string>
+    <string name="baxpay_bank_approve">Authenticatie voltooien</string>
+    <string name="baxpay_bank_refuse">Authenticatie laten mislukken</string>
+    <string name="baxpay_payment_failed">De betaling kon niet worden voltooid. Probeer het opnieuw.</string>
+    <string name="baxpay_authentication_failed">De authenticatie van de kaart (3D Secure) is mislukt. Probeer het opnieuw of gebruik een andere kaart.</string>
+    <string name="baxpay_card_declined">Uw kaart is geweigerd. Gebruik een andere kaart of een andere betaalmethode.</string>
+    <string name="baxpay_insufficient_funds">Er staat onvoldoende saldo op uw kaart. Gebruik een andere kaart of een andere betaalmethode.</string>
+    <string name="baxpay_incorrect_cvc">De beveiligingscode van de kaart is onjuist. Controleer de code en probeer het opnieuw.</string>
+    <string name="baxpay_expired_card">Deze kaart is verlopen.</string>
+    <string name="baxpay_too_many_tries">Te veel betaalpogingen. Wacht even en probeer het opnieuw.</string>
+    <string name="baxpay_link_closed">Deze link kan niet meer worden betaald. Neem contact op met de verkoper als u nog moet betalen.</string>
+</resources>

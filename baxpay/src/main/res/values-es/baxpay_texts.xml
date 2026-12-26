@@ -1,0 +1,24 @@
+<!-- Copied from BaxPay's payment page. Do not change it here. -->
+<resources>
+    <string name="baxpay_amount">Importe</string>
+    <string name="baxpay_requested_by">Solicitado por</string>
+    <string name="baxpay_secured_by">Pagos protegidos por BaxPay</string>
+    <string name="baxpay_card">Tarjeta</string>
+    <string name="baxpay_pay">Pagar %1$s</string>
+    <string name="baxpay_loading">Preparando el pago seguro…</string>
+    <string name="baxpay_close">Cerrar</string>
+    <string name="baxpay_test_title">Tarjetas de prueba</string>
+    <string name="baxpay_test_card_required">Esta es una página de prueba: use una tarjeta de prueba. No se cobra ninguna tarjeta real.</string>
+    <string name="baxpay_bank_title">3D Secure (prueba)</string>
+    <string name="baxpay_bank_body">En modo real, el banco de la tarjeta pediría ahora al pagador que confirme. Elige cómo termina esta autenticación de prueba.</string>
+    <string name="baxpay_bank_approve">Completar la autenticación</string>
+    <string name="baxpay_bank_refuse">Hacer fallar la autenticación</string>
+    <string name="baxpay_payment_failed">No se pudo completar el pago. Inténtalo de nuevo.</string>
+    <string name="baxpay_authentication_failed">La autenticación de la tarjeta (3D Secure) ha fallado. Inténtelo de nuevo o use otra tarjeta.</string>
+    <string name="baxpay_card_declined">Su tarjeta ha sido rechazada. Use otra tarjeta u otra forma de pago.</string>
+    <string name="baxpay_insufficient_funds">Su tarjeta no tiene fondos suficientes. Use otra tarjeta u otra forma de pago.</string>
+    <string name="baxpay_incorrect_cvc">El código de seguridad de la tarjeta es incorrecto. Compruébelo e inténtelo de nuevo.</string>
+    <string name="baxpay_expired_card">Esta tarjeta ha caducado.</string>
+    <string name="baxpay_too_many_tries">Demasiados intentos de pago. Espere y vuelva a intentarlo.</string>
+    <string name="baxpay_link_closed">Este enlace ya no se puede pagar. Póngase en contacto con el vendedor si aún necesita pagar.</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="baxpay_page">#131316</color>
+    <color name="baxpay_field">#1D1D20</color>
+    <color name="baxpay_text">#FAFAFA</color>
+    <color name="baxpay_quiet">#A1A1AA</color>
+    <color name="baxpay_line">#2F2F33</color>
+    <color name="baxpay_bad">#F87171</color>
+    <color name="baxpay_warm">#FBBF24</color>
+    <color name="stripe_toolbar_color_default" tools:ignore="ResourceName">#7D13D8</color>
+    <color name="stripe_toolbar_color_default_dark" tools:ignore="ResourceName">#7D13D8</color>
+    <bool name="baxpay_night">true</bool>
+</resources>
